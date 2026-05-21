@@ -10,10 +10,12 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server.js"
   },
   "dependencies": {
     "@hello-pangea/dnd": "^18.0.1",
+    "express": "^4.21.2",
     "@tailwindcss/vite": "^4.2.4",
     "autoprefixer": "^10.5.0",
     "axios": "^1.15.2",
